@@ -2,6 +2,6 @@
 
 ## Function
 
-'''
-print("Hello WOrld")
-'''
+```pyhton
+print("hello World")
+```
